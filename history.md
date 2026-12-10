@@ -4,6 +4,7 @@ A chronological list of changes, bug fixes, and other milestones
 
 ## History
 
++ 20261204 - 67,000 entries
 + 20261122 – Fifteenth anniversary of the blocklist
 + 20260928 - 66,000 entries
 + 20260714 - 65,000 entries
