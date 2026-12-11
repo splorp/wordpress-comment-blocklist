@@ -1590,7 +1590,7 @@ _москве
 -travel-size-
 -treatment-
 -turnik.ru/
--twitch.ru
+-twitch.ru/
 -uae/serv
 -uggs-
 -uggs.
@@ -17442,6 +17442,7 @@ classic-porn
 classic-shapewear
 classic-shval
 classic-ugg
+classicslots
 classicugg
 classweb
 clavulanate
@@ -24941,6 +24942,7 @@ fashionistablog
 fashionistblog
 fashionlist
 fashionmen
+fashionpromo
 fashions of drug
 fashionstore
 fashiontrend
@@ -46924,6 +46926,7 @@ promo-sys
 promo-team
 promo-vouch
 promo-wirk
+promo.ru/
 promo.store
 promo+
 promoart
@@ -48999,6 +49002,8 @@ responsibility gun
 responsibility handgun
 responsibility-gun
 responsibility-handgun
+responsible gambl
+responsible-gambl
 rest better!
 restaurant construction firm
 restaurant design firm
@@ -49459,7 +49464,7 @@ roxyugg
 royal call girl
 royal-club
 royalclub
-royale.ru
+royale.ru/
 royalitas kami
 royalitas-kami
 róże
@@ -52987,6 +52992,7 @@ slotplinko
 slotpulsa
 slotqq
 slots blackjack
+slots canada
 slots machine
 slots online
 slots pagan mas
@@ -52997,6 +53003,7 @@ slots tradicion
 slots virtual
 slots_on_the_internet
 slots-blackjack
+slots-canada
 slots-guide
 slots-machine
 slots-on-the-internet
@@ -53009,6 +53016,7 @@ slots-rtp
 slots-tradicion
 slots-virtual
 slots, blackjack
+slotscanada
 slotsguide
 slotsmachine
 slotsplatinum
@@ -65644,6 +65652,8 @@ zyvox
 целевые клиентские
 цена
 ценное мнение
+ценной вещь
+ценной ценн
 ценные советы
 цены
 цьому сайт
