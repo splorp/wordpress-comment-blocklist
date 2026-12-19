@@ -2520,6 +2520,7 @@ _москве
 .memy/
 .mihanblog.
 .moncler-
+.money-s.
 .monoblog.
 .mpeblog.
 .mpeblogs.
@@ -20517,16 +20518,20 @@ daunenweste
 dawkach witamin
 dawkach-witamin
 day bountiful
+day financial matter
 day lengthy
 day loan
 day long hunt
 day loubou
+day money matter
 day rv near
 day uitslag
 day-bountiful
 day-diet
+day-financial-matter
 day-lengthy
 day-loubou
+day-money-matter
 day-rv-near
 day-to-day deal
 day-uitslag
@@ -32002,6 +32007,10 @@ improvement,improve
 improvements shop
 improvements-shop
 improves reminiscence
+improving financial know
+improving financial manag
+improving-financial-know
+improving-financial-manag
 imptortant
 impulsionamento digital
 impulsionamento-digital
@@ -59094,7 +59103,15 @@ underhanded-girl
 underneath manag
 underneath-manag
 understand it cut
+understand money know
+understand money manag
+understand-money-know
+understand-money-manag
 understand-the-value
+understanding money know
+understanding money manag
+understanding-money-know
+understanding-money-manag
 understanding-the-value
 understood of
 understood-of
